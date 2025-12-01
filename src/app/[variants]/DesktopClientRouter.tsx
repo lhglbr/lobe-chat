@@ -1,18 +1,15 @@
 'use client';
 
-import { RouterProvider } from 'react-router-dom';
-
 import type { Locales } from '@/types/locale';
 
-import { createDesktopRouter } from './desktopRouter.config';
+import SillogicApp from '@/sillogic/App';
 
 interface ClientRouterProps {
   locale: Locales;
 }
 
 const ClientRouter = ({ locale }: ClientRouterProps) => {
-  const router = createDesktopRouter(locale);
-  return <RouterProvider router={router} />;
+  return <SillogicApp />;
 };
 
 ClientRouter.displayName = 'ClientRouter';
